@@ -1,0 +1,29 @@
+PC-6156 LARGE-Z SEMICLASSICAL PARTIAL RESULT VERIFIED
+flint_dps: 80
+bump_I0: [0.007029858406, 0.007029858407]
+bump_I1: [0.010544787609, 0.010544787610]
+bump_I1_over_I0: [1.499999999999, 1.500000000001] (exact 3/2)
+bump_I43_over_I1: [1.146880559900, 1.146880559901]
+bump_I53_over_I1: [1.316563069548, 1.316563069549]
+bump_J1_over_I1: [0.409729710008, 0.409729710009]
+sympy_exact_checks: PASS (Thm1 annihilator, Thm2 PDE + Runge-Lenz + c2(1..3), Thm3 C_vv closed form, Thm4 16/(3pi^2), Thm5 GEA2/HL95/H1s/Abar_o)
+theorem2_exact_c2: N=1:-5/8, N=2:-125/128, N=3:-305/256
+theorem2_rho_N_check_N1_4: PASS (max_rel_err=1.24e-15)
+theorem3_c2_wkb_log: [-0.5403796461, -0.5403796460] (-16/(3*pi^2))
+theorem3_c2_wkb_const: [-0.5943119055, -0.5943119054] (4*(9-4*gamma-16*ln2)/(3*pi^2))
+theorem3_c2_N14: shard=-2.0205626897, rem=-1.579184e-04, N^2*rem=-0.030952
+corollary3_1_ghost: log=[0.0300210914, 0.0300210915] (8/(27*pi^2)), const=[0.1112244893, 0.1112244894]
+theorem4_lda_bump: coeff=16/(3*pi^2), mid=[0.1350949115, 0.1350949116], avg=[0.0900632743, 0.0900632744], peano_max_viol=3.65e-15
+theorem5_gea2: neutral=[0.0093815910, 0.0093815911], bohr=[0.0125087881, 0.0125087882], sham=[0.0065671137, 0.0065671138]
+theorem5_hl95_and_abar: lda_in=[-0.0056289547, -0.0056289546], bohr_lda=[-0.0075052729, -0.0075052728], Abar_o=[0.3540488267, 0.3540488268]
+data_bundle: shards=8 samples=3832 raw_bytes=822224 gz_bytes=191691
+gz_sha256_prefix: results_0.json=f46b213edeb0 results_1.json=3b3666fafb8c results_2.json=aa629a20504a results_3.json=76d73f96b17f results_4.json=3f9fbe2305c3 results_5.json=1f9053a1198b results_6.json=93dbdc464f65 results_7.json=0ed785e2d947
+shard_norm_err_max: s1024=4.131e-11, s4096=1.021e-14
+arcb22_closed_shells_N6_14: ratio=[15.9999, 16.0008], rich_err=[3.25e-10, 4.11e-08], lda_err_max=4.19e-09
+shell_quadratic_max_res: 8.38e-13
+decomp_M0128: f1mf=0.136259 hf_lda=-0.078183 ghost=+0.221820 ens_lda=-0.300003
+decomp_M0256: f1mf=0.151164 hf_lda=-0.066406 ghost=+0.261728 ens_lda=-0.328134
+decomp_M0512: f1mf=0.160101 hf_lda=-0.059814 ghost=+0.298677 ens_lda=-0.358491
+decomp_M1024: f1mf=0.163022 hf_lda=-0.060006 ghost=+0.324299 ens_lda=-0.384306
+tamper_tests: 12/12 PASSED
+privacy_and_hygiene: PASS (0 CRLF, 0 trailing ws, 0 draft markers, 0 private matches)
